@@ -16,5 +16,7 @@ The scoreboard is named: cakekillscount
 
 
 To know the total players killed by a player:
+
 that scoreboard is out of mobkills.mcfunction (is in `data\cake\functions\essentials` and the function is `cake:essentials`)
+
 The scoreboard is named: cakeplayerkills
