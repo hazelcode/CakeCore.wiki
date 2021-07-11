@@ -1,6 +1,6 @@
 This page contains content working in the datapack versions:
 
-v0.1.7, v0.1.8
+v0.1.7, v0.1.8, v0.2
 
 
 File: `data\cake\functions\player\mobkills.mcfunction`
