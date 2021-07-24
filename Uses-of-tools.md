@@ -1,6 +1,6 @@
 > Contents in this article:
 
-1. Supported CakeCore versions
+1. [Supported CakeCore versions](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#supported-cakecore-versions)
 
 2. Description
 
