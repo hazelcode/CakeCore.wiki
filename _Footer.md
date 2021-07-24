@@ -1,1 +1,1 @@
-This datapack is owned by SteveDeMaincra (tacozyt in github, @SteveDeMaincra1 in Twitter)
+CakeCore is an owned datapack by SteveDeMaincra (tacozyt in github, @SteveDeMaincra1 in Twitter)
