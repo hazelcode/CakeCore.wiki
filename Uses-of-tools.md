@@ -4,9 +4,9 @@
 
 2. [Description](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#description)
 
-3. Scoreboards
+3. [Scoreboards](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#scoreboards)
 
-4. Function and location
+4. [Function and location](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#function-and-location)
 
 
 
