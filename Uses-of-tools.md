@@ -2,7 +2,7 @@
 
 1. [Supported CakeCore versions](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#supported-cakecore-versions)
 
-2. Description
+2. [Description](https://github.com/tacozyt/CakeCore/wiki/Uses-of-tools#description)
 
 3. Scoreboards
 
