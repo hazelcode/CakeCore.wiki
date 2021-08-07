@@ -14,7 +14,7 @@
 
 This page contains content working in the datapack versions:
 
-v0.1.7, v0.1.8, v0.2, v0.2.5
+v0.1.7, v0.1.8, v0.2, v0.2.5 and latest
 
 
 # Description
